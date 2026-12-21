@@ -1,0 +1,7 @@
+Иденти | Командная строка                                        | Дата и время     | Действия       | Изменен
+--------------------------------------------------------------------------------------------------------------
+     5 | install -y nginx libcap-ng-utils dnf-plugins-core       | 2026-12-20 18:22 | Install        |    5 EE
+     4 | update -y                                               | 2026-12-20 17:57 | I, O, U        |  509 E<
+     3 | autoremove -y --setopt=metadata_expire=-1               | 2026-11-21 18:22 | Removed        |    1 ><
+     2 | remove -y --setopt=metadata_expire=-1 open-vm-tools spi | 2026-11-21 18:20 | Removed        |    2 >E
+     1 |                                                         | 2026-11-21 18:05 | Install        | 1848 EE
